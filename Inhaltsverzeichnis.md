@@ -1,6 +1,6 @@
 # Requirements
 ## User Stories
-### Simple trade
+### [Simple Trade](https://github.com/alc-hsr/tauschboerse/wiki/Simple-Trade)
 ### Long winded trade
 ### Trade where one article becomes unavailable
 ## Use Cases
