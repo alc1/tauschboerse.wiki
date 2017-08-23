@@ -23,6 +23,7 @@
 ### Reject offer
 ### Make counter-offer
 ### Cancel transaction
+## Abgrenzungen
 
 # Detail Specification
 ## Data Model (Database)
