@@ -1,4 +1,8 @@
-# Anforderungen
+# Requirements
+## User Stories
+### Simple trade
+### Long winded trade
+### Trade where one article becomes unavailable
 ## Use Cases
 ### User registration
 ### Login
@@ -8,6 +12,8 @@
 ### Add article
 ### Edit article
 ### Delete article
+### Display transactions
+### Display transaction
 ### Simple search for articles
 ### Extended search for articles
 ### Display article
@@ -18,10 +24,7 @@
 ### Make counter-offer
 ### Cancel transaction
 
-### Decline transaction
-
-
-# Detail Spezifikation
+# Detail Specification
 ## Data Model (Database)
 ## Class diagrams
 ## Activity diagrams
