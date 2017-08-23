@@ -12,7 +12,10 @@
 ### Extended search for articles
 ### Display article
 ### Add Article to transaction
-### Submit transaction
+### Submit offer
+### Accept offer
+### Reject offer
+### Make counter-offer
 ### Cancel transaction
 
 ### Decline transaction
