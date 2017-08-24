@@ -4,6 +4,7 @@
 ### Long winded trade
 ### Trade where one article becomes unavailable
 ## Use Cases
+![UseCases_UserProfile](https://github.com/alc-hsr/tauschboerse/blob/master/docs/diagrams/UseCases_UserProfile.png)
 ### User registration
 ### Login
 ### Logout
