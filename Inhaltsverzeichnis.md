@@ -28,6 +28,7 @@
 
 # Detail Specification
 ## Data Model (Database)
+![DatabaseModel](https://github.com/alc-hsr/tauschboerse/blob/master/docs/diagrams/DatabaseModel.png)
 ## Class diagrams
 ## Activity diagrams
 ## RESTful API
