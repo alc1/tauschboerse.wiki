@@ -42,6 +42,12 @@ Retrieves all users in the following JSON format:
 ]}
 </pre>
 
+* GET `/api/users/:userId`<br>
+Retrieves the user with the given `userId` in the following JSON format:
+<pre>
+{"user":{"email":"text","name":"text","registration":"date","_id":"text"}}
+</pre>
+
 ## Components
 ## UI
 ### Pages/Routes on client
