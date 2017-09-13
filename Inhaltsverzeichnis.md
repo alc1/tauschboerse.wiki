@@ -36,35 +36,35 @@
 ## UI
 ### Pages/Routes on client
 
-`/`
+`/`<br>
 Home/Start page or redirect to `/marketplace`.
 Accessible for all users.
 
-`/marketplace`
+`/marketplace`<br>
 Page for the marketplace.
 Accessible for all users.
 
-`/article/:articleId`
+`/article/:articleId`<br>
 Detail page of the article with this `articleId`.
 Accessible for all users.
 
-`/user/:userId/transactions`
+`/user/:userId/transactions`<br>
 Overview about all exchange transactions of the user with this `userId`.
 Only accessible for the user with this `userId`.
 
-`/user/:userId/articles`
+`/user/:userId/articles`<br>
 Overview about all articles of the user with this `userId`.
 Only accessible for the user with this `userId` (could be opened for logged in users, but with read access only).
 
-`/user/:userId/details`
+`/user/:userId/details`<br>
 Overview about the profile informations of the user with this `userId`.
 Only accessible for the user with this `userId`.
 
-`/registration`
+`/registration`<br>
 Registration page.
 Only accessible for users which are not logged in.
 
-`/login`
+`/login`<br>
 Login page.
 Only accessible for users which are not logged in.
 
