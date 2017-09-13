@@ -38,7 +38,7 @@ Retrieves all users in the following JSON format:
 <pre>
 {"users":[
     {"email":"text","name":"text","registration":"date","_id":"text"},
-    {"email":"text","name":"text","registration":"date","_id":"text"}
+    ... more users ...
 ]}
 </pre>
 
@@ -46,6 +46,15 @@ Retrieves all users in the following JSON format:
 Retrieves the user with the given `userId` in the following JSON format:
 <pre>
 {"user":{"email":"text","name":"text","registration":"date","_id":"text"}}
+</pre>
+
+* GET `/api/users/:userId/articles`<br>
+Retrieves the articles of the user with the given `userId` in the following JSON format:
+<pre>
+{"articles":[
+    {"title":"text","description":"text","_id":"text","user":{"name":"text","_id":"text"}},
+    ... more articles ...
+]}
 </pre>
 
 ## Components
