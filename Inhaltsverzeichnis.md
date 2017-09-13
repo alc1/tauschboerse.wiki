@@ -32,39 +32,49 @@
 ## Class diagrams
 ## Activity diagrams
 ## RESTful API
+
+* GET `/api/users/`<br>
+Retrieves all users in the following JSON format:
+<pre>
+{"users":[
+    {"email":"text","name":"text","registration":"date","_id":"text"},
+    {"email":"text","name":"text","registration":"date","_id":"text"}
+]}
+</pre>
+
 ## Components
 ## UI
 ### Pages/Routes on client
 
-`/`<br>
+* `/`<br>
 Home/Start page or redirect to `/marketplace`.
 Accessible for all users.
 
-`/marketplace`<br>
+* `/marketplace`<br>
 Page for the marketplace.
 Accessible for all users.
 
-`/article/:articleId`<br>
+* `/article/:articleId`<br>
 Detail page of the article with this `articleId`.
 Accessible for all users.
 
-`/user/:userId/transactions`<br>
+* `/user/:userId/transactions`<br>
 Overview about all exchange transactions of the user with this `userId`.
 Only accessible for the user with this `userId`.
 
-`/user/:userId/articles`<br>
+* `/user/:userId/articles`<br>
 Overview about all articles of the user with this `userId`.
 Only accessible for the user with this `userId` (could be opened for logged in users, but with read access only).
 
-`/user/:userId/details`<br>
+* `/user/:userId/details`<br>
 Overview about the profile informations of the user with this `userId`.
 Only accessible for the user with this `userId`.
 
-`/registration`<br>
+* `/registration`<br>
 Registration page.
 Only accessible for users which are not logged in.
 
-`/login`<br>
+* `/login`<br>
 Login page.
 Only accessible for users which are not logged in.
 
