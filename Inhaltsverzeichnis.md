@@ -34,5 +34,38 @@
 ## RESTful API
 ## Components
 ## UI
-### Pages
+### Pages/Routes on client
+
+`/`
+Home/Start page or redirect to `/marketplace`.
+Accessible for all users.
+
+`/marketplace`
+Page for the marketplace.
+Accessible for all users.
+
+`/article/:articleId`
+Detail page of the article with this `articleId`.
+Accessible for all users.
+
+`/user/:userId/transactions`
+Overview about all exchange transactions of the user with this `userId`.
+Only accessible for the user with this `userId`.
+
+`/user/:userId/articles`
+Overview about all articles of the user with this `userId`.
+Only accessible for the user with this `userId` (could be opened for logged in users, but with read access only).
+
+`/user/:userId/details`
+Overview about the profile informations of the user with this `userId`.
+Only accessible for the user with this `userId`.
+
+`/registration`
+Registration page.
+Only accessible for users which are not logged in.
+
+`/login`
+Login page.
+Only accessible for users which are not logged in.
+
 ### Navigation
