@@ -6,10 +6,15 @@
 ## Use Cases
 ![UseCases_UserProfile](https://github.com/alc-hsr/tauschboerse/blob/master/docs/diagrams/UseCases_UserProfile.png)
 ### User registration
+Any user is able to create an account. Therefore a name, an email address and a password are required.
 ### Login
+After creating an account a user is able to login with his email address and password. After login the user is able to use all features of the application
 ### Logout
+As soon as the work is done the user can logout for security reasons.
 ### Edit user profile
+A logged in user has access to his user profile where he can edit the profile settings such as name, email address and password.
 ### Delete user profile
+If a user don't need his profile anymore, he can delete his account. In reality the account will just be deactivated.
 ### Add article
 ### Edit article
 ### Delete article
