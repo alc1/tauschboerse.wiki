@@ -14,7 +14,7 @@ As soon as the work is done the user can logout for security reasons.
 ### Edit user profile
 A logged in user has access to his user profile where he can edit the profile settings such as name, email address and password.
 ### Delete user profile
-If a user don't need his profile anymore, he can delete his account. In reality the account will just be deactivated.
+If a user doesn't need his account anymore, he can delete his profile. In reality the account will just be deactivated.
 ### Add article
 ### Edit article
 ### Delete article
