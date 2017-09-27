@@ -77,6 +77,12 @@ Returns the token when the user logged in successfully:
 {"token":"text"}
 </pre>
 
+* GET `/api/articles/:articleId`<br>
+Retrieves the article with the given `articleId` in the following JSON format:
+<pre>
+{"article":{"title":"text","description":"text","_id":"text","user":{"_id":"text","name":"text"}}}
+</pre>
+
 ## Components
 ## UI
 ### Pages/Routes on client
