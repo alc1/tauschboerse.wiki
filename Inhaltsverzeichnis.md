@@ -16,6 +16,7 @@ A logged in user has access to his user profile where he can edit the profile se
 ### Delete user profile
 If a user doesn't need his account anymore, he can delete his profile. In reality the account will just be deactivated.
 ### Add article
+In order to be able to trade within this application a user must create articles. He can create articles with the following data: Title, description, pictures, categories.
 ### Edit article
 ### Delete article
 ### Display transactions
