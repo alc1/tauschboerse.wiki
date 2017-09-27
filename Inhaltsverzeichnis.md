@@ -67,6 +67,16 @@ Retrieves the articles of the user with the given `userId` in the following JSON
 ]}
 </pre>
 
+* POST `/api/users/auth`<br>
+Login with the data from the client:
+<pre>
+{"credentials":{"email":"text","password":"text"}}
+</pre>
+Returns the token when the user logged in successfully:
+<pre>
+{"token":"text"}
+</pre>
+
 ## Components
 ## UI
 ### Pages/Routes on client
