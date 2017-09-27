@@ -22,7 +22,9 @@ Since an article has been added, it can be modified.
 ### Delete article
 If an article is not yet used in an exchange transaction it can be completely deleted, otherwise it just can be made invisible/deactivated.
 ### Display transactions
+In an overview a user can see his exchange transactions, optionally filtered by its state (e.g. requested, declined, ...).
 ### Display transaction
+When a transaction has been selected its details such as requested and offered articles become visible and further actions on the transaction are available there.
 ### Simple search for articles
 ### Extended search for articles
 ### Display article
