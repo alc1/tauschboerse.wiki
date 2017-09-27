@@ -42,6 +42,16 @@ Retrieves all users in the following JSON format:
 ]}
 </pre>
 
+* POST `/api/users/`<br>
+Creates a user with the data from the client:
+<pre>
+{"credentials":{"email":"text","name":"text","password":"text","passwordConfirmation":"text"}}
+</pre>
+Returns the token as after login when user has been created successfully:
+<pre>
+{"token":"text"}
+</pre>
+
 * GET `/api/users/:userId`<br>
 Retrieves the user with the given `userId` in the following JSON format:
 <pre>
