@@ -38,7 +38,6 @@ When a transaction has been selected its details such as requested and offered a
 
 # Detail Specification
 ## Data Model (Database)
-![DatabaseModel](https://github.com/alc-hsr/tauschboerse/blob/master/docs/diagrams/DatabaseModel.png)
 ## Class diagrams
 ## Activity diagrams
 ## RESTful API
